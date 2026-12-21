@@ -1,0 +1,99 @@
+CommsPanel 2.1.2 — User guide
+by Никита Индус / Nikita Indus
+
+REQUIREMENTS
+Windows 10/11 x64.
+Run the communication clients you want to use: Discord, Telegram Desktop
+and/or TeamSpeak 3. You do not need all three at once.
+The websites tab requires Microsoft Edge WebView2 Runtime.
+The standalone EXE does not require the .NET SDK.
+The current application interface is in Russian.
+
+1. FIRST RUN
+Save CommsPanel-v2.1.2.exe in a convenient folder and run it.
+If an older instance is running, quit it from its tray icon first;
+multiple instances can conflict over global hotkeys.
+Open your usual communication clients.
+Use windowed or borderless windowed mode in your game.
+Compatibility with a particular game needs testing; exclusive fullscreen
+is not the recommended mode.
+
+2. BASIC CONTROLS
+Ctrl + Alt + Space — show / hide the panel. Showing it restores interaction.
+Ctrl + Alt + I — toggle interactive mode and gaming mouse passthrough.
+The bottom button labelled «В игру» also enables gaming mode.
+The panel starts in interactive mode.
+
+In gaming mode the overlay stays visible but passes mouse input to the
+window beneath it. Switch back before clicking its buttons, entering text,
+scrolling a website or dragging the panel.
+The close button hides the panel to the tray. To quit, choose «Выход»
+(Exit) from the tray icon menu.
+Drag the header to move the panel. Drag its edges or use «Размер» (Size)
+to resize it. Position and size are saved.
+Open ? for settings and the Professional / Police MDT themes.
+
+3. DISCORD AND TELEGRAM
+Enable Windows notifications in the system and client settings.
+In Telegram, choose system notifications if that option is available.
+Only notifications saved in the Windows notification database are shown.
+This is not full chat history. Notifications missing from the system
+database will not appear in the panel.
+
+«Ответить в приложении» (Reply in app) opens your normal signed-in client.
+If you entered a draft, it is copied to the clipboard. Select the correct
+chat, paste with Ctrl+V and send manually.
+If a client is accessible only from the tray, open its main window first.
+The Discord microphone button uses the standard Ctrl+Shift+M shortcut.
+A confirmed Discord mute state may be unavailable.
+
+4. TEAMSPEAK 3
+Enable ClientQuery in the TeamSpeak 3 plugin settings.
+If its key is not detected automatically, open the TeamSpeak tab and use
+«Настройка» (Setup) to enter the key from the ClientQuery settings.
+Do not post the key in screenshots, messages or a public repository.
+Keep the normal TeamSpeak 3 client running for voice communication.
+TeamSpeak 6 is not directly supported.
+
+Browse the channel hierarchy, search for channels or users, and join the
+selected channel with «Войти в канал». The «Вид» (View) menu controls empty
+channels, members, spacers and counts. Drag the divider to resize the tree.
+Use the normal TeamSpeak client for password-protected channels.
+Channel, server and private text chats use ClientQuery and your existing
+server permissions. The microphone button reads and changes the mute state
+through ClientQuery.
+
+5. WEBSITES AND GTAW MDC
+Open «Сайты» (Websites). A GTAW MDC entry is provided by default.
+Enter a name and a full https:// address, then press + to add a site.
+Use the top dropdown to choose a site. «Сохранить» (Save) updates the
+selected entry; the minus button removes it. Back navigates to the previous
+page; refresh reloads it; the external-arrow button opens it in your browser.
+Sign in to websites normally with your own account.
+Disable gaming mouse passthrough before interacting with a page.
+
+6. HAPP INDICATOR
+The status checks responses from the local proxy associated with Happ.
+It does not confirm remote server or Internet connectivity.
+The floating badge can be moved or disabled in the panel settings.
+It may stay visible when the panel is hidden; quitting closes it.
+
+7. TROUBLESHOOTING
+Cannot see the panel: press Ctrl+Alt+Space or choose «Показать панель»
+(Show panel) from its tray menu.
+Cannot click the panel: press Ctrl+Alt+I to restore interaction.
+Panel captures the mouse while playing: enable passthrough with Ctrl+Alt+I.
+No notifications: check Windows and client settings. Not all notifications
+are saved in the system database, and its format can change with updates.
+TS3 not connected: check the running client, ClientQuery and its key.
+Websites unavailable: check that WebView2 Runtime is installed.
+Overlay not visible over a game: try borderless windowed mode.
+
+LOCAL DATA AND NOTES
+Preferences and website data are stored in %LOCALAPPDATA%\CommsPanel.
+If saved, the ClientQuery key is protected with Windows DPAPI.
+Third-party component licenses are available in the settings window.
+The EXE is not signed with a publisher certificate.
+The advertising banner is a visualization, not an exact screenshot.
+The source code is available in this repository; a separate source ZIP
+is also attached to the GitHub release.
