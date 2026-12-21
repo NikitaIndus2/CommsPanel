@@ -1,0 +1,25 @@
+# Build outputs
+**/bin/
+**/obj/
+**/dist/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+
+# Local settings, credentials and website profiles
+.env
+.env.*
+!.env.example
+settings.json
+ts3-key.bin
+clientquery.ini
+SitesBrowser/
+smoke-profile/
+self-test.txt
+*.log
+
+# Distribution assets are attached to GitHub Releases
+*.exe
+*.zip
